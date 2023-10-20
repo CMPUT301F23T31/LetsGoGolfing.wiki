@@ -5,4 +5,4 @@
 - Tools Used: https://app.diagrams.net/
 
 ## CRC Cards
-- Tools Used: https://echeung.me/crcmaker
+- Tools Used: lucid.app/lucidchart/
