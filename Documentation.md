@@ -39,7 +39,7 @@
 
 - Back Arrow: Brings user back to previous screen
 
-- Retake Photo: Allows user to retake a photo for whatever reason they feel it necessary
+- Retake Photo: Brings user back to camera to retake a photo for whatever reason they feel it necessary
 
 - Add Another Photo: Allows user to add multiple photos to an item
 
