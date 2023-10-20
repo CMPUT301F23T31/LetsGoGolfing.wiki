@@ -7,4 +7,4 @@
 ## CRC Cards
 - Tools Used: https://lucid.app/lucidchart/
 
-![CMPUT 301 CRC Cards - LetsGoGolfing](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/121320853/c4641c5d-a495-4efe-baf3-14a104a848ab)
+![CMPUT 301 CRC Cards - LetsGoGolfing](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/121320853/0d83aa71-4a52-4991-93fb-7de488f7e487)
