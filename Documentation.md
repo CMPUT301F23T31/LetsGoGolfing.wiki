@@ -70,9 +70,8 @@
 
 ## Storyboard Sequences
 - Tools Used: https://app.diagrams.net/
-![LetsGoGolfing - Storyboard Sequence Diagram drawio(1)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/1099878d-f6a4-48c0-95d8-317fa4b064b8)
+![LetsGoGolfing - Storyboard Sequence Diagram drawio(2)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/e2cf139e-2c49-48c7-970b-42bd38105e4e)
 
 ## CRC Cards
 - Tools Used: https://lucid.app/lucidchart/
-
 ![CMPUT 301 CRC Cards - LetsGoGolfing](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/121320853/0d83aa71-4a52-4991-93fb-7de488f7e487)
