@@ -16,6 +16,9 @@
 
 ### Scan Page
 ![UI or sth(17)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/8c9fb15b-1d5b-4266-a6c2-1851852bd6ef)
+- Retake Photo Button: Goes back to the camera screen to retake photo.
+- Confirm Button: Takes user to Add/Edit item screen, with the description and serial number autofilled.
+- Back Button: Takes user to the previous screen, in this case the main page screen with displays the list of items.
 
 ### View Item Details Page
 ![UI or sth(24)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/5f1fdb8d-dc3e-47a9-9442-60d32060ab61)
