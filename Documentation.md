@@ -3,6 +3,18 @@
 
 ### Main Page
 ![UI or sth(16)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/7e240dd5-9c26-467a-94c7-55f43d5a6152)
+The buttons on the main page are the following:
+- The username button takes you to your user page where you can see info related to your account
+- The search bar lets you search for any specific item
+- The sort button will let a user sort the page in any of the specified ways. This button will also let the user the filter the
+the items in using one of those _____
+- Each item on the page displays could display its image, estimated value, description, tags, and more.
+- Short pressing on an item takes you to the page's Item Details page
+- Long pressing on an item selects that item and lets you add tags or delete those selected items.
+- Pressing on the "Edit" icon of any item takes you to that item's Add/Edit item page (with the entries pre-filled).
+- The total estimated value of all items is displayed at the bottom.
+- Pressing on the "+" icon takes you to the Add/Edit item page (with the entries all empty.)
+- Pressing on "Scan Item" opens that camera for the user the user to take a photo and be led to the Scan Item page.
 
 ### Scan Page
 ![UI or sth(17)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/8c9fb15b-1d5b-4266-a6c2-1851852bd6ef)
