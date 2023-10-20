@@ -26,29 +26,34 @@
 ### Upload Photo from Camera Page 
 ![UI or sth(19)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/d3e54b92-4052-434e-a34e-0f6a25afbb9f)
 
-- Back Arrow: Brings user back to previous screen
+-Back Arrow: Brings user back to previous screen
 
-- Retake Photo: Allows user to retake a photo for whatever reason they feel it necessary
+-Retake Photo: Allows user to retake a photo for whatever reason they feel it necessary
 
-- Add Another Photo: Allows user to add multiple photos to an item
+-Add Another Photo: Allows user to add multiple photos to an item
 
-- Confirm: Brings user to the View Photo Page
+-Confirm: Brings user to the View Photo Page
 
 ### Upload Photo from Gallery Page
 ![UI or sth(20)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/257d61be-ce27-4acb-adb6-4cdb65c98812)
 
-- Photo Grid: Allows the user to scroll and select photos from their gallery that they would like to add to an item
+-Photo Grid: Allows the user to scroll and select photos from their gallery that they would like to add to an item
 
-- Confirm: Brings user to the View Photo Page
+-Confirm: Brings user to the View Photo Page
 
 ### View Photo Page
 ![UI or sth(21)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/f9cddf0d-699e-45d9-9f51-c3aad009b5d8)
+- Change Photo Button (middle left): User is given prompt to either take a photo through the camera app or select a photo from their gallery, depending on their selection, the next screen will be either a camera or their photo gallery.
+- Delete Photo Button (middle right): Photo is removed from the item, and the user is taken back to the Item Detail page, where the item is under edit still, this time without that photo.
+- Back Button (top left): Brings user back to the previous page, in this case the Item Detail page.
 
 ### Login Page
 ![UI or sth(22)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/7b6ab253-00eb-4256-b01e-dee80bf78f86)
+- Login Button (middle): Takes you to the Main Page, which displays the list of your items, along with all the Main Page elements (search, scan, edit, etc...).
 
 ### Profile Page
-![UI or sth(23)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/5d042b80-53c9-429e-ad4c-0ebfe59965b2)
+![UI or sth(23)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/5d042b80-53c9-429e-ad4c-0ebfe59965b2) 
+- Back Button (top left): brings user back to the previous screen (main page).
 
 ## Storyboard Sequences
 - Tools Used: https://app.diagrams.net/
