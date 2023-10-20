@@ -1,8 +1,8 @@
 ## User Interface Mock-ups
-- Tools Used: https://app.diagrams.net/
+- Tools Used: https://figma.com/
 
 ## Storyboard Sequences
 - Tools Used: https://app.diagrams.net/
 
 ## CRC Cards
-- Tools Used: lucid.app/lucidchart/
+- Tools Used: https://lucid.app/lucidchart/
