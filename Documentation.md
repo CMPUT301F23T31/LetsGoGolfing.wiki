@@ -26,20 +26,20 @@
 ### Upload Photo from Camera Page 
 ![UI or sth(19)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/d3e54b92-4052-434e-a34e-0f6a25afbb9f)
 
--Back Arrow: Brings user back to previous screen
+- Back Arrow: Brings user back to previous screen
 
--Retake Photo: Allows user to retake a photo for whatever reason they feel it necessary
+- Retake Photo: Allows user to retake a photo for whatever reason they feel it necessary
 
--Add Another Photo: Allows user to add multiple photos to an item
+- Add Another Photo: Allows user to add multiple photos to an item
 
--Confirm: Brings user to the View Photo Page
+- Confirm: Brings user to the View Photo Page
 
 ### Upload Photo from Gallery Page
 ![UI or sth(20)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/257d61be-ce27-4acb-adb6-4cdb65c98812)
 
--Photo Grid: Allows the user to scroll and select photos from their gallery that they would like to add to an item
+- Photo Grid: Allows the user to scroll and select photos from their gallery that they would like to add to an item
 
--Confirm: Brings user to the View Photo Page
+- Confirm: Brings user to the View Photo Page
 
 ### View Photo Page
 ![UI or sth(21)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/f9cddf0d-699e-45d9-9f51-c3aad009b5d8)
