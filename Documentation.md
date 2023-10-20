@@ -9,9 +9,19 @@
 
 ### View Item Details Page
 ![UI or sth(24)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/5f1fdb8d-dc3e-47a9-9442-60d32060ab61)
+- The Name, Description, Date, Model, Make, Value, Comment, Serial and Tags fields are not editable.
+- View Photo button transitions to View Photo Page
+- Edit Info button transitions to Add/Edit Item Page with corresponding Name, Description, Date, Model, Make, Value, Comment, Serial and Tags fields filled.
+- Back button takes you to the previous page
 
 ### Add/Edit Item Page
 ![UI or sth(25)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/466dfa6d-b076-4e38-a4d2-7cfa927ee95e)
+- Name, Description, Date, Model, Make, Value, Comment, Serial, Tags fields are editable
+- Name, Description, Model, Make, Comment, Serial, Tags fields accept alphanumeric characters
+- Value field accepts numbers
+- Date field accepts dates from date picker
+- Add Photo button prompts user to open camera or photo gallery then transitions to Upload Photo from Camera Page or Upload Photo from Gallery Page respectively
+- Confirm button saves changes made to all fields as well as photos added then transitions to Main Page
 
 ### Upload Photo from Camera Page
 ![UI or sth(19)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/d3e54b92-4052-434e-a34e-0f6a25afbb9f)
