@@ -1,15 +1,38 @@
 ## User Interface Mock-ups
 - Tools Used: https://figma.com/
 
+### Main Page
+![UI or sth(16)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/7e240dd5-9c26-467a-94c7-55f43d5a6152)
+
+### Scan Page
+![UI or sth(17)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/8c9fb15b-1d5b-4266-a6c2-1851852bd6ef)
+
+### View Item Details Page
+![UI or sth(24)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/5f1fdb8d-dc3e-47a9-9442-60d32060ab61)
+
+### Add/Edit Item Page
+![UI or sth(25)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/466dfa6d-b076-4e38-a4d2-7cfa927ee95e)
+
+### Upload Photo from Camera Page
+![UI or sth(19)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/d3e54b92-4052-434e-a34e-0f6a25afbb9f)
+
+### Upload Photo from Gallery Page
+![UI or sth(20)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/257d61be-ce27-4acb-adb6-4cdb65c98812)
+
+### View Photo Page
+![UI or sth(21)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/f9cddf0d-699e-45d9-9f51-c3aad009b5d8)
+
+### Login Page
+![UI or sth(22)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/7b6ab253-00eb-4256-b01e-dee80bf78f86)
+
+### Profile Page
+![UI or sth(23)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/5d042b80-53c9-429e-ad4c-0ebfe59965b2)
 
 ## Storyboard Sequences
 - Tools Used: https://app.diagrams.net/
-
-![LetsGoGolfing - Storyboard Sequence Diagram drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/c12dfdbf-b3e5-4104-b6ef-a012a36e610c)
+![LetsGoGolfing - Storyboard Sequence Diagram drawio(1)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/1099878d-f6a4-48c0-95d8-317fa4b064b8)
 
 ## CRC Cards
-
-
 - Tools Used: https://lucid.app/lucidchart/
 
 ![CMPUT 301 CRC Cards - LetsGoGolfing](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/121320853/0d83aa71-4a52-4991-93fb-7de488f7e487)
