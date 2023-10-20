@@ -3,11 +3,9 @@
 
 ### Main Page
 ![UI or sth(16)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/103848228/7e240dd5-9c26-467a-94c7-55f43d5a6152)
-The buttons on the main page are the following:
 - The username button takes you to your user page where you can see info related to your account
 - The search bar lets you search for any specific item
-- The sort button will let a user sort the page in any of the specified ways. This button will also let the user the filter the
-the items in using one of those _____
+- The sort button will let a user sort the page by date, description, make, or estimated value by ascending or descending order. This button will also let the user the filter the the items in using one of those date, description or make.
 - Each item on the page displays could display its image, estimated value, description, tags, and more.
 - Short pressing on an item takes you to the page's Item Details page
 - Long pressing on an item selects that item and lets you add tags or delete those selected items.
