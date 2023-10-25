@@ -2,7 +2,7 @@
 ## Attending Members
 - [ ] Levi Thomas
 - [ ] Ky Nguyen
-- [ ] Lubomyr Soraka
+- [ ] Lubomyr Soroka
 - [ ] Jordan Isaac
 - [ ] Jaden Mailman
 - [ ] Vedant Talati
@@ -14,7 +14,7 @@
 ### Ky Nguyen
 - 
 
-### Lubomyr Soraka
+### Lubomyr Soroka
 - 
 
 ### Jordan Isaac
