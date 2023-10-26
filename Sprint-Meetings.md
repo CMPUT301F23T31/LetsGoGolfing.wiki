@@ -9,19 +9,26 @@
 
 ## Assigned User Stories
 ### Levi Thomas
-- 
+- US 02.01.01 View list of items
 
 ### Ky Nguyen
-- 
+- US 03.01.01
 
 ### Lubomyr Soroka
-- 
+- US 02.02.01 Display total estimate value
 
 ### Jordan Isaac
-- 
+- US 01.01.01 Add an item to inventory
+- US 01.02.01 View an item and its details
+- US 01.03.01 Edit details of an item
+- US 01.04.01 Delete item
 
 ### Jaden Mailman
-- 
+- Making XML design for each fragment
 
 ### Vedant Talati
-- 
+- US 06.01.01 Profiles with a unique username
+- US 01.01.01 Add an item to inventory
+- US 01.02.01 View an item and its details
+- US 01.03.01 Edit details of an item
+- US 01.04.01 Delete item
