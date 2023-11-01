@@ -32,3 +32,34 @@
 - US 01.02.01 View an item and its details
 - US 01.03.01 Edit details of an item
 - US 01.04.01 Delete item
+
+# Review/Planning Meeting - 2023-11-01
+## Attending Members
+- [x] Levi Thomas
+- [x] Ky Nguyen
+- [x] Lubomyr Soroka
+- [x] Jordan Isaac
+- [x] Jaden Mailman
+- [x] Vedant Talati
+
+## Talking Points
+- Is the project template a good fit? Do we understand how we transition between fragments?
+
+## Assigned User Stories
+### Levi Thomas
+- 
+
+### Ky Nguyen
+- 
+
+### Lubomyr Soroka
+- 
+
+### Jordan Isaac
+- 
+
+### Jaden Mailman
+- 
+
+### Vedant Talati
+- 
