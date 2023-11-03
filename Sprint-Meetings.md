@@ -42,9 +42,6 @@
 - [x] Jaden Mailman
 - [x] Vedant Talati
 
-## Talking Points
-- Is the project template a good fit? Do we understand how we transition between fragments?
-
 ## Assigned User Stories
 ### Levi Thomas
 - 
