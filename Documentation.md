@@ -87,9 +87,9 @@
 ### Main Page
 ![Main](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/ba1f4898-7ed2-4fe9-956d-efdea68fb101)
 - The top left button with the human icon takes you to the user profile page where you can see information about your profile
-- The search bar at the top allows you to search specific items 
-- The sort button at the top right will let a user sort the page by date, description, make, or estimated value by ascending or descending order. This button will also let the user the filter the items by date, description or make.
-- Each item on the page displays could display its image, description and tags. (image are not attachable yet so only the placeholder will be visible)
+- The search bar at the top does nothing for now. (item search not implemented)
+- The sort button at the top right does nothing for now. (category sort not implemented)
+- Each item on the page displays could display its image, description and tags. (images are not attachable yet so only the placeholder will be visible)
 - Selecting an item by clicking on it takes you to the Item Details page.
 - The total estimated value of all items is displayed at the bottom.
 - Pressing on the "+" icon takes you to the Add/Edit item page (with the entries all empty).
@@ -107,7 +107,7 @@
 - If taken to this page from the add item option in main page, the fields are empty
 - If taken to this page from the edit item option in a specific item's info view page, the fields are filled with that item's corresponding information
 - Add photo button does nothing for now.
-- Confirm button would add a brand-new item if done from add item option or save the changes to an item's info if done from edit item option.
+- Confirm button would add a brand-new item if done from add item option or save the changes to an item's info if done from edit item option. The user will then be navigated back to previous page accordingly
 - The fields are editable, and any data sanitization would be done after confirmation.
 
 ### User Profile Page
@@ -120,3 +120,4 @@
 
 ## Revised Storyboard Sequences (Half-way point)
 - Tools Used: https://app.diagrams.net/
+![Halfway_Storyboard drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/959b48c3-937e-415a-a1ea-596af15cf0de)
