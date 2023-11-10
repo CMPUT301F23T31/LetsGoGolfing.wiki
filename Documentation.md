@@ -121,3 +121,7 @@
 ## Revised Storyboard Sequences (Half-way point)
 - Tools Used: https://app.diagrams.net/
 ![Fixed_StoryBoard_Halfway drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/f8114c10-92db-48c0-aca2-7494c927945b)
+
+## UML Class Diagram
+- Tools Used: https://app.diagrams.net/
+![ClassDiagram drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/113640042/bbc7b8b3-15c7-4c99-911d-8a2b845af5a6)
