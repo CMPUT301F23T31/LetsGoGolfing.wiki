@@ -124,5 +124,6 @@
 
 ## UML Class Diagram
 - Tools Used: https://app.diagrams.net/
-![ClassDiagram drawio(2)](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/113640042/4b732230-fb73-41fe-8670-c4489d5f2d73)
+![ClassDiagramFixed drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/e5f335cf-3b40-4805-987c-e10b1bb3ab80)
+
 
