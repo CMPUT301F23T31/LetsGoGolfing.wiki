@@ -95,7 +95,7 @@ We decided to use bottom navigation template.
 ### Additional Notes
 The MVVM architecture is very difficult for us to work with and everyone is on a different level of understanding. We are going to keep with it for now but it will likely cause issues in the future.
 
-## Review Meeting - 2023-11-08
+# Review Meeting - 2023-11-08
 ### Levi
 - Integrated View Item list with firebase and Jaden's UI
 
