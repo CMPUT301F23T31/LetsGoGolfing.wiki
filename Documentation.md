@@ -120,4 +120,4 @@
 
 ## Revised Storyboard Sequences (Half-way point)
 - Tools Used: https://app.diagrams.net/
-![Halfway_Storyboard drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/959b48c3-937e-415a-a1ea-596af15cf0de)
+![Fixed_StoryBoard_Halfway drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/f8114c10-92db-48c0-aca2-7494c927945b)
