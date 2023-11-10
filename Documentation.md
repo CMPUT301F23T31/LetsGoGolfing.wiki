@@ -78,3 +78,45 @@
 ## CRC Cards
 - Tools Used: https://lucid.app/lucidchart/
 ![CMPUT 301 CRC Cards - LetsGoGolfing](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/121320853/0d83aa71-4a52-4991-93fb-7de488f7e487)
+
+
+
+## Revised UI Mock Up before half-way point
+- Tools used: Android Studio built in .xml layout editor
+
+### Main Page
+![Main](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/ba1f4898-7ed2-4fe9-956d-efdea68fb101)
+- The top left button with the human icon takes you to the user profile page where you can see information about your profile
+- The search bar at the top allows you to search specific items 
+- The sort button at the top right will let a user sort the page by date, description, make, or estimated value by ascending or descending order. This button will also let the user the filter the items by date, description or make.
+- Each item on the page displays could display its image, description and tags. (image are not attachable yet so only the placeholder will be visible)
+- Selecting an item by clicking on it takes you to the Item Details page.
+- The total estimated value of all items is displayed at the bottom.
+- Pressing on the "+" icon takes you to the Add/Edit item page (with the entries all empty).
+- Pressing on the camera icon does nothing for now.
+
+### Item Details Page
+![ItemDetail](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/ee2c2726-40ee-4abe-8b3c-fc9cb9cb524d)
+- The Name, Description, Date, Model, Make, Value, Comment, Serial and Tags fields are not editable. The entries are prefilled with the corresponding item's fields.
+- View photo button does nothing for now.
+- Edit info button takes the user to Add/Edit item page (with the entries all prefilled with item info).
+- The home button at the top left takes the user back to the main page
+
+### Add/Edit Item Page
+![ItemEdit](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/d5a62850-4709-4c0d-b5a0-31f7e7fbbfcd)
+- If taken to this page from the add item option in main page, the fields are empty
+- If taken to this page from the edit item option in a specific item's info view page, the fields are filled with that item's corresponding information
+- Add photo button does nothing for now.
+- Confirm button would add a brand-new item if done from add item option or save the changes to an item's info if done from edit item option.
+- The fields are editable, and any data sanitization would be done after confirmation.
+
+### User Profile Page
+![UserProfile](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/1cbf1b05-e90a-4dc8-af92-2c8a30c90a30)
+- Home Button (top left): brings user back to the previous screen (main page).
+
+### Login Page
+![Login](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/83ea53ea-04c1-4aed-94ad-b8370ab855c7)
+- Login Button (middle): Takes you to the Main Page, which displays the list of your items, along with all the Main Page elements.
+
+## Revised Storyboard Sequences (Half-way point)
+- Tools Used: https://app.diagrams.net/
