@@ -94,7 +94,7 @@ We are unable to continue with using MVVM. Nobody is experienced enough to commu
 - Vedant Talati  
 
 **Assigned User Stories:**  
-- **Levi:**  
+- **Levi:** Refactor ViewDetails, US 01.02.05, US 01.03.05, US 02.04.01, US 02.05.01
 - **Jordan:**  
 - **Jaden:**  
 - **Ky:**  
