@@ -1,15 +1,5 @@
 # Project Meetings
 
-## Sprint Meetings
-
-### [2023-10-25](#2023-10-25)
-### [2023-11-01](#2023-11-01)
-### [2023-11-08 Review](#2023-11-08-review)
-### [2023-11-08 Planning](#2023-11-08-planning)
-### [2023-11-23](#2023-11-23)
-
----
-
 ## 2023-10-25
 **Attending Members:**  
 - Levi Thomas  
