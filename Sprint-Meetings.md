@@ -101,3 +101,10 @@ We are unable to continue with using MVVM. Nobody is experienced enough to commu
 - **Vedant:** Refactor MainActivity, Refactor AddItemActivity, US 03.05.01, US 03.04.01, US 02.07.01, US 02.06.01, US 02.05.01, US 02.04.01
 - **Lubomyr:** US 03.03.01, Testing Issues
 
+**Notes:**
+All User Stories have been assigned. Right now the main concern is refactoring and fixing the code base, if you search the tag "code base" in our issues, you'll see the four we need to be working on. For now they have been assigned to Jordy, Levi, and Vedant, but anyone can take a look at them and feel free to offer suggestions for fixes. Once refactoring is done we will merge whatever we've done onto main and then go on from there. With that said, you can definitely start your own branch off main whenever you want, don't need to wait for the refactoring.
+
+Important things to remember: 
+- Branch off of main before you do your work
+- Assign branches to user stories as you go, super important since it got messy last time.
+- Internal deadline Nov 29th (Wednesday)
