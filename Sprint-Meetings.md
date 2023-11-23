@@ -105,6 +105,7 @@ We decided to use the bottom navigation template.
 
 #### Vedant Talati
 - US 06.01.01 Create and link frontend to user profile backend
+- Helped Jordy with list item management
 
 ### Additional Notes
 The MVVM architecture is very difficult for us to work with and everyone is on a different level of understanding. We are going to keep with it for now but it will likely cause issues in the future.
@@ -128,7 +129,7 @@ The MVVM architecture is very difficult for us to work with and everyone is on a
 - Unable to manage navigation map between XML files. Needs more research
 
 ### Vedant
-- Cannot figure out navigation between User Profile and Home page. Or passing information between ViewModels.
+- Cannot figure out navigation between User Profile and Home page. Or passing information between ViewModels under MVVM.
 
 ---
 
