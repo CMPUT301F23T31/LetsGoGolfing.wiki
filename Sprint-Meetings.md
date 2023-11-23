@@ -45,7 +45,7 @@ We decided to use the bottom navigation template.
 - **Lubomyr Soroka:** US 02.02.01 link frontend and backend for total estimate value  
 - **Jordan Isaac:** US 01.03.01 Link add and edit item backend with frontend, US 01.04.01 Implement Delete Item Backend  
 - **Jaden Mailman:** Finish XML for pages that will be seen during demo  
-- **Vedant Talati:** US 06.01.01 Create and link frontend to user profile backend, Helped Jordy with list item management  
+- **Vedant Talati:** US 06.01.01 Create and link frontend to user profile backend, Helped Jordan with list item management
 
 **Additional Notes:**  
 The MVVM architecture is very difficult for us to work with and everyone is on a different level of understanding. We are going to keep with it for now but it will likely cause issues in the future.
@@ -58,7 +58,7 @@ The MVVM architecture is very difficult for us to work with and everyone is on a
 **Lubomyr:** Unable to create UI elements for Total Estimated Value under MVVM  
 **Jordan:** Got stuck with Navigation between delete, add, edit and view items under MVVM  
 **Jaden:** Unable to manage navigation map between XML files. Needs more research  
-**Vedant:** Cannot figure out navigation between User Profile and Home page. Or passing information between ViewModels under MVVM.
+**Vedant:** Cannot figure out navigation between User Profile and Home page. Or passing information between ViewModels under MVVM
 
 ---
 
