@@ -94,10 +94,10 @@ We are unable to continue with using MVVM. Nobody is experienced enough to commu
 - Vedant Talati  
 
 **Assigned User Stories:**  
-- **Levi:** Refactor ViewDetails, US 01.02.05, US 01.03.05, US 02.04.01, US 02.05.01
-- **Jordan:**  
-- **Jaden:**  
-- **Ky:**  
-- **Vedant:**  
-- **Lubomyr:**  
+- **Levi:** Refactor ViewDetails, Refactor MainActivity, Month Date Glitch, US 01.02.05, US 01.03.05, US 02.04.01, US 02.05.01
+- **Jordan:** Refactor ManageTagsActivity, Refactor MainActivity, US 03.05.01, US 03.04.01, US 02.07.01, US 02.06.01
+- **Jaden:** US 04.01.01, US 04.03.01, US 05.01.01, US 05.02.01
+- **Ky:** US 04.01.01, US 04.03.01, US 05.02.01, US 05.01.01
+- **Vedant:** Refactor MainActivity, Refactor AddItemActivity, US 03.05.01, US 03.04.01, US 02.07.01, US 02.06.01, US 02.05.01, US 02.04.01
+- **Lubomyr:** US 03.03.01, Testing Issues
 
