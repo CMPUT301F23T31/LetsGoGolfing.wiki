@@ -146,3 +146,25 @@ We are unable to continue with using MVVM. Nobody is experienced enough to commu
 
 ### Vedant
 - Implement Tags and User Profile for Non-MVVM Functionality.
+
+# Planning Meeting 2023-11-23
+## Attending Members
+- [x] Levi Thomas
+- [x] Ky Nguyen
+- [x] Lubomyr Soroka
+- [x] Jordan Isaac
+- [x] Jaden Mailman
+- [x] Vedant Talati
+
+## Assigned User Stories
+### Levi
+
+### Jordan
+
+### Jaden
+
+### Ky
+
+### Vedant
+
+### Lubomyr
