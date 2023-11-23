@@ -1,5 +1,17 @@
-# Planning Meeting - 2023-10-25
-## Attending Members
+# Project Meetings
+
+## Sprint Meetings
+
+### [2023-10-25](#2023-10-25)
+### [2023-11-01](#2023-11-01)
+### [2023-11-08 Review](#2023-11-08-review)
+### [2023-11-08 Planning](#2023-11-08-planning)
+### [2023-11-23](#2023-11-23)
+
+---
+
+## 2023-10-25
+### Attending Members
 - [x] Levi Thomas
 - [x] Ky Nguyen
 - [x] Lubomyr Soroka
@@ -7,40 +19,40 @@
 - [x] Jaden Mailman
 - [x] Vedant Talati
 
-## Assigned User Stories
-### Levi Thomas
+### Assigned User Stories
+#### Levi Thomas
 - US 02.01.01
 - US 02.01.02
 - US 02.01.03
 - US 02.01.04
 
-### Ky Nguyen
+#### Ky Nguyen
 - US 03.01.01
 - US 03.01.02
 - US 03.01.03
 
-### Lubomyr Soroka
+#### Lubomyr Soroka
 - US 02.02.01
 - US 02.02.02
 - US 02.02.03
 
-### Jordan Isaac
+#### Jordan Isaac
 - US 01.01.01
 - US 01.01.02
 - US 01.01.03
 - US 01.01.04
 - US 01.01.05
 
-### Jaden Mailman
+#### Jaden Mailman
 - Making XML design for each fragment
 
-### Vedant Talati
+#### Vedant Talati
 - US 06.01.01
 - US 06.01.02
 - US 06.01.03
 
 ### Additional Notes
-We decided to use bottom navigation template.
+We decided to use the bottom navigation template.
 
 ## Review
 ### Levi
@@ -57,14 +69,16 @@ We decided to use bottom navigation template.
 - Started on backend for Total Estimated Value
 
 ### Jaden
-- Completed rough drafts of all xml pages in UI mocks
+- Completed rough drafts of all XML pages in UI mocks
 
 ### Vedant
 - Completed User Profile backend
 - Integrated User Profile with Firebase
 
-# Planning Meeting - 2023-11-01
-## Attending Members
+---
+
+## 2023-11-01
+### Attending Members
 - [x] Levi Thomas
 - [x] Ky Nguyen
 - [x] Lubomyr Soroka
@@ -72,30 +86,32 @@ We decided to use bottom navigation template.
 - [x] Jaden Mailman
 - [x] Vedant Talati
 
-## Assigned User Stories
-### Levi Thomas
+### Assigned User Stories
+#### Levi Thomas
 - US 02.01.01 Integrate Firebase with Item List
 
-### Ky Nguyen
+#### Ky Nguyen
 - US 03.01.01 Create add tags and define tags UI
 
-### Lubomyr Soroka
+#### Lubomyr Soroka
 - US 02.02.01 link frontend and backend for total estimate value
 
-### Jordan Isaac
+#### Jordan Isaac
 - US 01.03.01 Link add and edit item backend with frontend
 - US 01.04.01 Implement Delete Item Backend
 
-### Jaden Mailman
+#### Jaden Mailman
 - Finish XML for pages that will be seen during demo
 
-### Vedant Talati
+#### Vedant Talati
 - US 06.01.01 Create and link frontend to user profile backend
 
 ### Additional Notes
 The MVVM architecture is very difficult for us to work with and everyone is on a different level of understanding. We are going to keep with it for now but it will likely cause issues in the future.
 
-# Review Meeting - 2023-11-08
+---
+
+## 2023-11-08 Review
 ### Levi
 - Integrated View Item list with firebase and Jaden's UI
 
@@ -114,8 +130,10 @@ The MVVM architecture is very difficult for us to work with and everyone is on a
 ### Vedant
 - Cannot figure out navigation between User Profile and Home page. Or passing information between ViewModels.
 
-# Planning Meeting 2023-11-08
-## Attending Members
+---
+
+## 2023-11-08 Planning
+### Attending Members
 - [x] Levi Thomas
 - [x] Ky Nguyen
 - [x] Lubomyr Soroka
@@ -126,29 +144,31 @@ The MVVM architecture is very difficult for us to work with and everyone is on a
 ## **Important Note**
 We are unable to continue with using MVVM. Nobody is experienced enough to communicate about it and progress is grinding to a halt. We are starting from the Basic Views Template on another branch and will be migrating what is salvageable from the MVVM branches into Basic Views. The majority of our commits and branches will be opened and closed in the next three days. We have decided to move US 02.04.01 and US 04.01.01 from Half-way Checkpoint to Final Checkpoint Milestone with permission from TA. To the TA's that are marking this, we apologize for the chaos that will follow.
 
-## Assigned User Stories
-### Levi
+### Assigned User Stories
+#### Levi
 - View and Edit Item Details
 
-### Jordan
+#### Jordan
 - Migrate Features from MVVM
 
-### Jaden
+#### Jaden
 - Fix and Implement UI functionality for Selecting and deleting items
 
-### Ky
+#### Ky
 - Update UI Mockups
 - Write Tests and Documentation for new Non-MVVM functionality.
 
-### Lubomyr
+#### Lubomyr
 - Create UML for Non-MVVM
 - Create Sub-issues
 
-### Vedant
+#### Vedant
 - Implement Tags and User Profile for Non-MVVM Functionality.
 
-# Planning Meeting 2023-11-23
-## Attending Members
+---
+
+## 2023-11-23
+### Attending Members
 - [x] Levi Thomas
 - [x] Ky Nguyen
 - [x] Lubomyr Soroka
@@ -156,15 +176,15 @@ We are unable to continue with using MVVM. Nobody is experienced enough to commu
 - [x] Jaden Mailman
 - [x] Vedant Talati
 
-## Assigned User Stories
-### Levi
+### Assigned User Stories
+#### Levi
 
-### Jordan
+#### Jordan
 
-### Jaden
+#### Jaden
 
-### Ky
+#### Ky
 
-### Vedant
+#### Vedant
 
-### Lubomyr
+#### Lubomyr
