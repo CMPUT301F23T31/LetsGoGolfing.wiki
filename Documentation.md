@@ -125,3 +125,7 @@
 ## UML Class Diagram
 - Tools Used: https://app.diagrams.net/
 ![ClassDiagramWithBG drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/ded01ea5-f51c-460b-b1b4-a6cd0e026fa3)
+
+
+### Revised UI Mock Up before half-way point
+- Tools used: Android Studio built in .xml layout editor
