@@ -108,3 +108,14 @@ Important things to remember:
 - Branch off of main before you do your work
 - Assign branches to user stories as you go, super important since it got messy last time.
 - Internal deadline Nov 29th (Wednesday)
+
+## 2023-11-30
+**Attending Members:**  
+- Levi Thomas  
+- Ky Nguyen  
+- Lubomyr Soroka  
+- Jordan Isaac  
+- Jaden Mailman  
+- Vedant Talati  
+
+**Notes:** Almost every feature is implemented. We are now going to start refactoring, writing more tests, writing javadocs and updating the wiki. We will be wiping the database and hopefully that doesnt break things.
