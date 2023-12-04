@@ -128,7 +128,7 @@
 
 
 
-### Revised UI Mock Up for the final delivery of the project
+### REVISED UI Mock Up for the final delivery of the project
 - Tools used: Android Studio built in .xml layout editor
 
 ### Main Page
