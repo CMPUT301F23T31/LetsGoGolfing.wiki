@@ -182,6 +182,11 @@
 - Cancel Button would discard the changes and takes the user back to the Main Page
 - Confirm Button would update the item's details and all its newly attached photos and tags to the database and takes the user back to the Main Page.
 
+## Revised Storyboard Sequences (Final)
+- Tools Used: https://app.diagrams.net/
+![FinalStoryboardSequenceDiagram drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/818ea6fa-102a-4fa2-bb5f-a00d0f8a0dce)
+
+
 ## Updated UML Class Diagram
 https://drive.google.com/file/d/1c7kn41_nWGT6HXv4dAK1hQgMxK2DBSq-/view?usp=sharing
 ![Updated ClassDiagram drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/6e44e24b-6e81-4f2e-8331-c5e4a0e2cbbb)
