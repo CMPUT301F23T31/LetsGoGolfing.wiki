@@ -129,3 +129,34 @@
 
 ### Revised UI Mock Up before half-way point
 - Tools used: Android Studio built in .xml layout editor
+
+### Main Page
+![main_page](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/3f4a05d3-3b09-4f92-bf24-48fe26e8d8db)
+- The top left button with the human icon takes you to the user profile page where you can see information about your profile.
+- The search bar at the top applies the selected filtering mode to the item list using the input keyword.
+- The sort button next to the search bar allows you to select from a list of possible sorting categories (date, description, make, value, name and tags). The user can choose to whether sort in ascending or descending order. By default, when the main activity page is launched for the first time it sorts items by name in ascending order.
+- The filter button at the top right allows you to select from a list of possible filtering categories (name, description, tag, make, date). 
+- Each item on the page displays could display its image, description and tags. If the item has no attached images, a placeholder image is displayed instead.
+- Selecting an item by clicking on it takes you to the Item Details page.
+- The total estimated value of all items is displayed at the bottom.
+- Pressing on the "+" icon takes you to the Add Item page (with the entries all empty).
+- Pressing on the camera icon turns on barcode scanning mode where it takes you to the camera. After a photo is taken, it either takes you to the Add Item page with details of the item prefilled in suitable fields using the information returned by a barcode lookup API, or it takes you back to the Main Page if no barcodes are detected in the photo. 
+
+### Login Page
+![login_page](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/bd1e7617-e962-4cd0-aaed-008af8241591)
+- Login Button (bottom right): If the username exists in the database, it takes you to the Main page, which displays the list of your items, along with all the Main Page elements. If no such username exists, it displays a prompt asking the user to sign up first
+- Sign Up (bottom left): If the username exists in the database, it displays a prompt asking the user to login since their profile has already been created before. If no such username exists, it creates a new user with the given username in the database and takes you to the Main page of that newly created profile.
+
+### Item Details Page
+
+- The Name, Description, Date, Model, Make, Value, Comment, Serial and Tags fields are not editable. The entries are prefilled with the corresponding item's fields.
+- View photo button does nothing for now.
+- Edit info button takes the user to Add/Edit item page (with the entries all prefilled with item info).
+- The home button at the top left takes the user back to the main page
+
+### Item Photos Page
+![image](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/7e076449-7994-495a-9242-5b67b8aae5b4)
+- The photos attached to the corresponding item is displayed in a scrollable view.
+- The Back Button at the top left takes you back to the View Details page for the same item.
+- At the top right of each displayed photo is a small Delete Button. Selecting it would immediately remove the image from the item in the database and refresh the view to remove the deleted photo. 
+
