@@ -127,7 +127,8 @@
 ![ClassDiagramWithBG drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/ded01ea5-f51c-460b-b1b4-a6cd0e026fa3)
 
 
-### Revised UI Mock Up before half-way point
+
+### Revised UI Mock Up for the final delivery of the project
 - Tools used: Android Studio built in .xml layout editor
 
 ### Main Page
@@ -180,3 +181,6 @@
 - Add Photo Button will ask the user if they'd like to use photos taken from the camera or from the existing gallery. If camera mode is selected, it takes the user to the camera, and after a photo is taken, it is added to the current item and the user is taken back to the Add Item page. If gallery mode is selected, it takes the user to the device's local gallery, and after a photo is selected, it is added to the current item and the user is taken back to the Add Item page. 
 - Cancel Button would discard the changes and takes the user back to the Main Page
 - Confirm Button would update the item's details and all its newly attached photos and tags to the database and takes the user back to the Main Page.
+
+## Updated UML Class Diagram
+![Updated ClassDiagram drawio](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/6e44e24b-6e81-4f2e-8331-c5e4a0e2cbbb)
