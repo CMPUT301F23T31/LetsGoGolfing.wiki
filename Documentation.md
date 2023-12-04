@@ -152,10 +152,9 @@
 - The current user's total item count and estimated total value is displayed.
 - Home Button (top left): brings user back to the previous screen (main page).
 
-
 ### Item Details Page
-![item_details_page](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/b97484fa-7546-41cf-8a0c-84389fbc8354)
-- The Name, Description, Date, Model, Make, Value, Comment, Serial and Tags fields are not editable. The entries are prefilled with the corresponding item's fields.
+![item_details_page](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/fb78de49-223a-429c-a0e0-b3a3c3ddec9d)
+- The Name, Description, Date, Model, Make, Value, Comment, Serial and Tags fields are not editable. The entries are prefilled with the selected item's fields.
 - View photo button takes the user to Item Photos page where it displays the photos attached to the current item.
 - Edit info button takes the user to Edit Item page (with the entries all prefilled with item info).
 - The home button at the top left takes the user back to the main page
@@ -170,9 +169,14 @@
 ![add_item_page](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/d905ea69-272e-414f-ad2e-177f7a61e7d2)
 - If it was launched from the "+" button in Main Page, the fields are empty. If it was launched via barcode scanning mode, the fields are prefilled with the appropriate details collected from barcode lookup API.
 - Add Tags Button would display a dialog where the user can either tag the item with existing tags in the database or add brand new tags.
-- Add Photo Button would ask the user if they'd like to use photos taken from the camera or from the existing gallery. If camera mode is selected, it takes the user to the camera, and after a photo is taken it is added to the current item and the user is taken back to the Add Item page. If gallery mode is selected, it takes the user to the device's local gallery, and after a photo is selected it is added to the current item and the user is taken back to the Add Item page. 
+- Add Photo Button will ask the user if they'd like to use photos taken from the camera or from the existing gallery. If camera mode is selected, it takes the user to the camera, and after a photo is taken, it is added to the current item and the user is taken back to the Add Item page. If gallery mode is selected, it takes the user to the device's local gallery, and after a photo is selected, it is added to the current item and the user is taken back to the Add Item page. 
 - Cancel Button would discard the current item pending to be added and takes the user back to the Main Page
-- Confirm Button would upload he current pending item and all its attached photos and tags to the database and takes the user back to the Main Page.
+- Confirm Button would upload the current pending item and all its attached photos and tags to the database and takes the user back to the Main Page.
 
 ### Edit Item Page
-- 
+![edit_items_page](https://github.com/CMPUT301F23T31/LetsGoGolfing/assets/90399268/b97484fa-7546-41cf-8a0c-84389fbc8354)
+- All the fields are prefilled with the corresponding item's details.
+- Add Tags Button would display a dialog where the user can either tag the item with existing tags in the database or add brand new tags.
+- Add Photo Button will ask the user if they'd like to use photos taken from the camera or from the existing gallery. If camera mode is selected, it takes the user to the camera, and after a photo is taken, it is added to the current item and the user is taken back to the Add Item page. If gallery mode is selected, it takes the user to the device's local gallery, and after a photo is selected, it is added to the current item and the user is taken back to the Add Item page. 
+- Cancel Button would discard the changes and takes the user back to the Main Page
+- Confirm Button would update the item's details and all its newly attached photos and tags to the database and takes the user back to the Main Page.
